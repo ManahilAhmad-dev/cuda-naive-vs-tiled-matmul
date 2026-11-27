@@ -1,7 +1,5 @@
 # CUDA Matrix Multiplication: Naive vs. Tiled (Shared Memory)
 
-Parallel and Distributed Computing – Assignment 2, Question 1
-
 **Manahil Ahmad** 
 
 ---
