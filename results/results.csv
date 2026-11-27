@@ -1,0 +1,9 @@
+gpu,cc,sms,mem_gb,N,tile,kernel,mode,block_size,blocks_total,blocks_timed,reps,measured_ms,total_ms,gflops,estimated,verified,max_rel_err
+"Tesla T4",7.5,40,15.6,10000,32,naive,full,0,1,1,2,3693.6641,3693.6641,541.47,0,PASS,4.238e-09
+"Tesla T4",7.5,40,15.6,10000,32,tiled,full,0,1,1,2,2342.5342,2342.5342,853.78,0,PASS,4.238e-09
+"Tesla T4",7.5,40,15.6,20000,32,naive,full,0,1,1,2,33132.3838,33132.3838,482.91,0,PASS,2.910e-09
+"Tesla T4",7.5,40,15.6,20000,32,tiled,full,0,1,1,2,20746.4912,20746.4912,771.21,0,PASS,2.910e-09
+"Tesla T4",7.5,40,15.6,50000,32,naive,blocked-sampled,16384,16,2,1,137521.5938,640384.8238,390.39,1,PASS,2.737e-09
+"Tesla T4",7.5,40,15.6,50000,32,tiled,blocked-sampled,16384,16,2,1,68201.0156,317585.7273,787.19,1,PASS,2.737e-09
+"Tesla T4",7.5,40,15.6,100000,32,naive,blocked-sampled,14336,49,2,1,223080.1328,5427188.6011,368.51,1,PASS,6.927e-09
+"Tesla T4",7.5,40,15.6,100000,32,tiled,blocked-sampled,14336,49,2,1,106658.1445,2594824.8233,770.76,1,PASS,6.927e-09

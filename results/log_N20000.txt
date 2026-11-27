@@ -1,0 +1,12 @@
+GPU: Tesla T4 | CC 7.5 | 40 SMs | 15.6 GB total, 15.5 GB free | smem/block 48 KB
+N = 20000, TILE = 32, one matrix = 1.60 GB, A+B+C = 4.80 GB
+Mode: full (entire A, B, C resident on GPU)
+  naive rep 1: 31837.971 ms
+  naive rep 2: 34426.797 ms
+  tiled rep 1: 20743.805 ms
+  tiled rep 2: 20749.178 ms
+
+kernel mode                measured_ms       total_ms    GFLOP/s      check
+naive  full                   33132.38       33132.38       482.9       PASS
+tiled  full                   20746.49       20746.49       771.2       PASS
+Speed-up tiled vs naive: 1.60x

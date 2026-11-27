@@ -1,0 +1,14 @@
+GPU: Tesla T4 | CC 7.5 | 40 SMs | 15.6 GB total, 15.5 GB free | smem/block 48 KB
+N = 50000, TILE = 32, one matrix = 10.00 GB, A+B+C = 30.00 GB
+Mode: blocked | block 16384 x 16384 | 4 x 4 = 16 blocks of C | panels 3.28 GB each
+Timing 2 of 16 blocks (sampled: total time is extrapolated by FLOP count)
+  naive block (0,2) 16384x16384: 68533.461 ms
+  naive block (2,0) 16384x16384: 68988.133 ms
+  tiled block (0,2) 16384x16384: 34295.367 ms
+  tiled block (2,0) 16384x16384: 33905.648 ms
+
+kernel mode                measured_ms       total_ms    GFLOP/s      check
+naive  blocked-sampled       137521.59      640384.82*      390.4       PASS
+tiled  blocked-sampled        68201.02      317585.73*      787.2       PASS
+Speed-up tiled vs naive: 2.02x
+* estimated from timed blocks
