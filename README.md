@@ -2,8 +2,7 @@
 
 Parallel and Distributed Computing – Assignment 2, Question 1
 
-**Manahil Ahmad** · F2023332060
-Department of Artificial Intelligence, University of Management and Technology (UMT), Lahore
+**Manahil Ahmad** 
 
 ---
 
